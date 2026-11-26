@@ -1,11 +1,11 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:330000,100:ff0033&height=220&section=header&text=JONIBEK&fontSize=80&fontColor=ffffff&fontAlignY=45&desc=Full-Stack%20JavaScript%20Developer&descAlignY=68&descSize=20&animation=fadeIn&stroke=ff0033&strokeWidth=1" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:330000,100:ff0033&height=220&section=header&text=JONIBEK&fontSize=80&fontColor=ffffff&fontAlignY=45&desc=Frontend%20%C2%B7%20Mobile%20%C2%B7%20Telegram%20Bots&descAlignY=68&descSize=20&animation=fadeIn&stroke=ff0033&strokeWidth=1" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF0033&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+Full-Stack+Developer+%F0%9F%92%BB;%3E+React+%7C+Next.js+%7C+Node.js;%3E+Telegram+bot+developer+%F0%9F%A4%96;%3E+32%2B+projects+deployed+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF0033&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+Frontend+Developer+%F0%9F%92%BB;%3E+React+%7C+Next.js+%7C+TypeScript;%3E+Mobile+apps+%F0%9F%93%B1;%3E+Telegram+bot+developer+%F0%9F%A4%96;%3E+32%2B+projects+deployed+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,10 +22,10 @@
 ```bash
 jonibek@dev:~$ whoami
   name      : Jonibek
-  role      : Full-Stack JavaScript Developer
+  role      : Frontend Developer
   frontend  : React · Next.js · TypeScript · Tailwind
-  backend   : Node.js · Express · PostgreSQL · SQLite
-  bots      : Telegraf · grammY  (Telegram)
+  mobile    : Mobile apps 📱
+  bots      : Telegram bots · Telegraf · grammY
   extra     : Three.js · GSAP · Framer Motion · 3D web
   deploy    : Vercel
   status    : [■■■■■■■■□□] always learning...
@@ -41,7 +41,7 @@ jonibek@dev:~$ echo $CONTACT
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,sqlite,threejs,vercel,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=threejs,vercel,git,github,vscode&theme=dark" />
 </p>
 
 <p align="center">
@@ -51,8 +51,6 @@ jonibek@dev:~$ echo $CONTACT
   <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat-square&logo=three.js&logoColor=ff0033" />
   <img src="https://img.shields.io/badge/React_Router-000000?style=flat-square&logo=reactrouter&logoColor=ff0033" />
   <img src="https://img.shields.io/badge/NextAuth-000000?style=flat-square&logo=nextdotjs&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Zod-000000?style=flat-square&logo=zod&logoColor=ff0033" />
   <img src="https://img.shields.io/badge/Telegraf-000000?style=flat-square&logo=telegram&logoColor=ff0033" />
   <img src="https://img.shields.io/badge/grammY-000000?style=flat-square&logo=telegram&logoColor=ff0033" />
   <img src="https://img.shields.io/badge/Vitest-000000?style=flat-square&logo=vitest&logoColor=ff0033" />
@@ -85,10 +83,10 @@ jonibek@dev:~$ echo $CONTACT
       <a href="https://xavfli-chiqindilar-geuf.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-ff0033?style=for-the-badge&logo=vercel&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
-      <h4>💼 <a href="https://github.com/jonibekdiv/ishbor">Ishbor</a></h4>
-      <p>Ish e'lonlari platformasi: JWT auth, rate limit, xavfsiz REST API.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>JWT</code></p>
-      <a href="https://ishbor-pi.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-ff0033?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+      <h4>📱 <a href="https://github.com/jonibekdiv/honor-clone">Honor Clone</a></h4>
+      <p>Honor brendi sayti kloni: zamonaviy, responsive interfeys.</p>
+      <p><code>React</code> <code>Vite</code> <code>CSS</code></p>
+      <a href="https://honor-clone-chi.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-ff0033?style=for-the-badge&logo=vercel&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
@@ -114,7 +112,7 @@ jonibek@dev:~$ echo $CONTACT
     <td width="50%" valign="top">
       <h4>📚 <a href="https://github.com/jonibekdiv/labrery_bot">Library Bot</a></h4>
       <p>Kutubxona uchun Telegram bot, ma'lumotlar bazasi bilan.</p>
-      <p><code>Node.js</code> <code>Telegraf</code> <code>SQLite</code></p>
+      <p><code>JavaScript</code> <code>Telegraf</code> <code>Telegram</code></p>
     </td>
   </tr>
 </table>
