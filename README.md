@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ranger-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff0033?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://t.me/jonibekdev"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=ff0033" /></a>
   <a href="https://github.com/jonibekdiv"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
   <img src="https://komarev.com/ghpvc/?username=jonibekdiv&label=PROFILE+VIEWS&color=ff0033&style=for-the-badge" />
@@ -31,6 +32,7 @@ jonibek@dev:~$ whoami
   status    : [■■■■■■■■□□] always learning...
 
 jonibek@dev:~$ echo $CONTACT
+  portfolio → ranger-portfolio.vercel.app
   telegram  → @jonibekdev
 ```
 
